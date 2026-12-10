@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.13](https://github.com/phi-ag/setup-binaryen/compare/v1.0.12...v1.0.13) (2026-12-10)
+
+
+### Miscellaneous Chores
+
+* **deps:** update googleapis/release-please-action digest to 21a2b05 ([764e303](https://github.com/phi-ag/setup-binaryen/commit/764e3039ac8b0b9008f71cabdaa4182514d709e7))
+* **deps:** update googleapis/release-please-action digest to 668c1de ([23d8cf9](https://github.com/phi-ag/setup-binaryen/commit/23d8cf93827707c2488c7f13418b9cf521c019e6))
+
 ## [1.0.12](https://github.com/phi-ag/setup-binaryen/compare/v1.0.11...v1.0.12) (2026-10-01)
 
 
